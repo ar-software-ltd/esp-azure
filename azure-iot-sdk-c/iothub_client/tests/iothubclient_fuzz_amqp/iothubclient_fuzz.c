@@ -77,7 +77,7 @@ static size_t g_message_recv_count = 0;
 static int g_packet_id_fuzz = -1;
 
 char* test_filepath;
-unsigned char fuzzpacket_buffer[4096];
+EXT_RAM_BSS_ATTR static unsigned char fuzzpacket_buffer[4096];
 size_t fuzzpacket_len;
 int fuzzpacket_id = -1;
 

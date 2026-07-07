@@ -76,8 +76,8 @@ static size_t test_sasl_frame_value_size;
 static unsigned char* sasl_frame_value_decoded_bytes;
 static size_t sasl_frame_value_decoded_byte_count;
 
-static char expected_stringified_io[8192];
-static char actual_stringified_io[8192];
+EXT_RAM_BSS_ATTR static char expected_stringified_io[8192];
+EXT_RAM_BSS_ATTR static char actual_stringified_io[8192];
 static uint64_t sasl_frame_descriptor_ulong;
 
 static void stringify_bytes(const unsigned char* bytes, size_t byte_count, char* output_string)

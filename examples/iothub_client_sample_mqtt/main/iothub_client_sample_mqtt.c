@@ -33,8 +33,8 @@
 static const char* connectionString = EXAMPLE_IOTHUB_CONNECTION_STRING;
 
 static int callbackCounter;
-static char msgText[1024];
-static char propText[1024];
+EXT_RAM_BSS_ATTR static char msgText[1024];
+EXT_RAM_BSS_ATTR static char propText[1024];
 static bool g_continueRunning;
 #define MESSAGE_COUNT CONFIG_MESSAGE_COUNT
 #define DOWORK_LOOP_NUM     3

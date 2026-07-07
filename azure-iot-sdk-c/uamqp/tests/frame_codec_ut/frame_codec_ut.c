@@ -61,8 +61,8 @@ static TEST_LIST_ITEM** list_items = NULL;
 static size_t list_item_count = 0;
 static unsigned char* sent_io_bytes;
 static size_t sent_io_byte_count;
-static char expected_stringified_io[8192];
-static char actual_stringified_io[8192];
+EXT_RAM_BSS_ATTR static char expected_stringified_io[8192];
+EXT_RAM_BSS_ATTR static char actual_stringified_io[8192];
 
 void stringify_bytes(const unsigned char* bytes, size_t byte_count, char* output_string)
 {
