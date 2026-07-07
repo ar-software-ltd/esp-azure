@@ -704,7 +704,7 @@ static char * read_file(const char * file_path) {
 }
 
 const char* get_file_path(const char *filename) {
-    static char path_buf[2048] = { 0 };
+    EXT_RAM_BSS_ATTR static char path_buf[2048] = { 0 };
     memset(path_buf, 0, sizeof(path_buf));
     sprintf(path_buf, "%s/%s", tests_path, filename);
     return path_buf;

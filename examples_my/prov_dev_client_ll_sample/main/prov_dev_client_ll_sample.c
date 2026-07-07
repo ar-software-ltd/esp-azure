@@ -308,7 +308,7 @@ int prov_dev_client_ll_sample_run()
                     (void)tickcounter_get_current_ms(tick_counter_handle, &current_tick);
                     if ((current_tick - last_send_time) / 1000 > TIME_BETWEEN_MESSAGES)
                     {
-                        static char msgText[1024];
+                        EXT_RAM_BSS_ATTR static char msgText[1024];
                         sprintf_s(msgText, sizeof(msgText), "{ \"message_index\" : \"%zu\" }", msg_count++);
 
                         IOTHUB_MESSAGE_HANDLE msg_handle = IoTHubMessage_CreateFromByteArray((const unsigned char*)msgText, strlen(msgText));

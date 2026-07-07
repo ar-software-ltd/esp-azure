@@ -105,8 +105,8 @@ static const unsigned char test_sasl_challenge[] = { 'x', '3' }; /* these are so
 
 static AMQP_VALUE test_sasl_value = (AMQP_VALUE)0x5242;
 
-static char expected_stringified_io[8192];
-static char actual_stringified_io[8192];
+EXT_RAM_BSS_ATTR static char expected_stringified_io[8192];
+EXT_RAM_BSS_ATTR static char actual_stringified_io[8192];
 static unsigned char* frame_codec_received_bytes;
 static size_t frame_codec_received_byte_count;
 static unsigned char* io_send_bytes;

@@ -75,8 +75,8 @@ static size_t performative_decoded_byte_count;
 
 static const PAYLOAD test_user_payload = { test_frame_payload_bytes, sizeof(test_frame_payload_bytes) };
 
-static char expected_stringified_io[8192];
-static char actual_stringified_io[8192];
+EXT_RAM_BSS_ATTR static char expected_stringified_io[8192];
+EXT_RAM_BSS_ATTR static char actual_stringified_io[8192];
 static uint64_t performative_ulong;
 
 static void deallocate_actual_payload(void)

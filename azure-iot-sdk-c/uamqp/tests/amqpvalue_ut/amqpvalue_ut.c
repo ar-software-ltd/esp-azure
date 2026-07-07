@@ -78,8 +78,8 @@ static void _Bool_ToString(char* string, size_t bufferSize, _Bool val)
 
 static unsigned char* encoded_bytes;
 static size_t encoded_byte_count;
-static char actual_stringified[8192];
-static char expected_stringified[8192];
+EXT_RAM_BSS_ATTR static char actual_stringified[8192];
+EXT_RAM_BSS_ATTR static char expected_stringified[8192];
 static size_t when_shall_encoder_output_fail = 0;
 static size_t encoder_output_call_count;
 static size_t decoded_value_count;
